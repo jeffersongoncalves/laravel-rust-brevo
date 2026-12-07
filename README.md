@@ -2,6 +2,10 @@
 
 # Laravel Rust Brevo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-brevo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-brevo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-brevo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-brevo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-brevo?style=flat-square)](LICENSE.md)
+
 [Brevo](https://www.brevo.com/) (formerly Sendinblue) API v3 client for [Laravel for Rust](https://laravel.com/rust): account, contacts, lists, email and SMS campaigns, senders, transactional email and SMS.
 
 Rust port of [jeffersongoncalves/laravel-brevo](https://github.com/jeffersongoncalves/laravel-brevo). `send_email` takes an `Email` struct, and its `to` holds plain addresses.
