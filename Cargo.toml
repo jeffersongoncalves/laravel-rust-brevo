@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-brevo"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Brevo (Sendinblue) API v3 client for Laravel for Rust: account, contacts, lists, email and SMS campaigns, senders, transactional email and SMS"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-brevo"
+keywords = ["laravel", "brevo", "sendinblue", "email-marketing", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
