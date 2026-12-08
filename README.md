@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-brevo](https://github.com/jeffersongonc
 
 ```toml
 [dependencies]
-laravel-rust-brevo = "0.1"
+jeffersongoncalves-laravel-rust-brevo = "0.1"
 ```
 
 ```rust

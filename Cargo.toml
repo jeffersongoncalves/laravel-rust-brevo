@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-brevo"
+name = "jeffersongoncalves-laravel-rust-brevo"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Brevo (Sendinblue) API v3 client for Laravel for Rust: account, c
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-brevo"
 keywords = ["laravel", "brevo", "sendinblue", "email-marketing", "api-client"]
+
+[lib]
+name = "laravel_rust_brevo"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
